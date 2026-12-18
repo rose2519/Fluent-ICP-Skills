@@ -1,7 +1,7 @@
 # Fluent-ICP-Skills
 
 面向 **Ansys Fluent 2024 R2 · 2D 轴对称 ICP（感应耦合等离子体）** 的公开 Agent Skills 仓库。  
-**第一个技能：[`fluent-icp-workbench`](fluent-icp-workbench/SKILL.md)** —— 只读核验算例、按症状查 65 张故障卡、静态审查 UDF、连接 Fluent MCP / PyFluent、导航公开教程。
+**技能：[`fluent-icp-workbench`](fluent-icp-workbench/SKILL.md)** —— 只读核验算例、按症状查 65 张故障卡、静态审查 UDF、连接 Fluent MCP / PyFluent、导航公开教程。
 
 > 配套教程与故障手册：[Fluent-ICP-Learning-Lab](https://github.com/rose2519/Fluent-ICP-Learning-Lab)  
 > 科研实现与版本记录（独立仓库）：`ICP-Plasma-Simulation-and-Power-Control-Toolkit`
@@ -10,14 +10,15 @@
 
 ### 1. 安装到 Agent 的 skills 目录
 
-把整个 `fluent-icp-workbench/` 文件夹复制到你所用 Agent 的 user skills 目录（不同客户端路径不同，以客户端设置为准），保留目录名与 `SKILL.md`。例如：
+把整个 `fluent-icp-workbench/` 文件夹复制到你所用 Agent 的 user skills 目录，保留目录名与 `SKILL.md`。以 Codex 为例（默认读取 `~/.codex/skills/`，Windows 为 `%USERPROFILE%\.codex\skills\`）：
 
 ```powershell
-# 示例：本机豆包 user skills（路径以你实际环境为准）
-Copy-Item -Recurse -Force .\fluent-icp-workbench "$env:APPDATA\..\Local\Doubao\User Data\Default\.doubao\agent_mode\workspace\.user_skills\"
+git clone https://github.com/rose2519/Fluent-ICP-Skills.git
+New-Item -ItemType Directory -Force "$HOME\.codex\skills" | Out-Null
+Copy-Item -Recurse -Force .\Fluent-ICP-Skills\fluent-icp-workbench "$HOME\.codex\skills\"
 ```
 
-或在 Codex / Claude 等支持 skills 的客户端中把 skills 根目录指向本仓库（仓库根目录下的 `fluent-icp-workbench/` 即为技能目录）。
+其他支持 skills 的客户端同理：把 `fluent-icp-workbench/` 放进它的 skills 目录，或把 skills 根目录指向本仓库（仓库根目录下的 `fluent-icp-workbench/` 即为技能目录）。
 
 ### 2. 直接说触发语
 
@@ -49,7 +50,7 @@ Fluent-ICP-Skills/
 ├── THIRD_PARTY_NOTICES.md
 └── fluent-icp-workbench/
     ├── SKILL.md             # 入口：四条硬规矩 + 五种模式分流
-    ├── agents/              # 豆包 / OpenAI 显示名配置（“ICP 仿真工作台”）
+    ├── agents/              # 客户端显示名配置（通用 / OpenAI）
     ├── references/
     │   ├── power-audit-checklist.md   # 四功率口径、平衡公式、C90/v1.3.0 参照值
     │   ├── symptom-routing.md         # 65 张故障卡症状→最快检查路由

@@ -10,8 +10,8 @@
 | 主题 | 文件 | 在线地址 |
 |---|---|---|
 | 总入口 / 学习路线 | `README.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab |
-| **从零开始完整教程（Part 1–5）**：几何与网格 → 边界与求解 → 首跑验收 → 第一个教学 UDF → ICP 参考工况与 Agent 接管 | `docs/tutorials/从零开始-2D轴对称ICP仿真-完整教程-StepByStep.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/tutorials/从零开始-2D轴对称ICP仿真-完整教程-StepByStep.md |
-| **我犯过的错·完整总结（ALL-MISTAKES）** | `docs/mistakes/00-我犯过的错-完整总结-ALL-MISTAKES.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/mistakes/00-我犯过的错-完整总结-ALL-MISTAKES.md |
+| **从零开始完整教程（Part 1–5）**：几何与网格 → 边界与求解 → 首跑验收 → 常量体积热源教学 UDF → ICP 参考工况与 Agent 接管 | `docs/tutorials/从零开始-2D轴对称ICP仿真-完整教程-StepByStep.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/tutorials/从零开始-2D轴对称ICP仿真-完整教程-StepByStep.md |
+| **踩坑全记录·完整总结（ALL-MISTAKES）** | `docs/mistakes/00-踩坑全记录-完整总结-ALL-MISTAKES.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/mistakes/00-踩坑全记录-完整总结-ALL-MISTAKES.md |
 | 专题：30 kW 功率没进温度 | `docs/mistakes/01-30kW功率没进温度-Power-vs-Temperature.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/mistakes/01-30kW功率没进温度-Power-vs-Temperature.md |
 | 专题：电流缓降与多稳态 | `docs/mistakes/02-电流一直降与多稳态-Current-Drift-and-Multistability.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/mistakes/02-电流一直降与多稳态-Current-Drift-and-Multistability.md |
 | 专题：周期性熄火与全场缩放补丁 | `docs/mistakes/03-周期性熄火与全场缩放补丁-Periodic-Flameout-and-Field-Scaling.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/mistakes/03-周期性熄火与全场缩放补丁-Periodic-Flameout-and-Field-Scaling.md |

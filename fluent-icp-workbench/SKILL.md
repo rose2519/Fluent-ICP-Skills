@@ -101,7 +101,7 @@ python3 scripts/energy_balance.py --mdot-in 1e-4 --T-in 300 --mdot-out 1e-4 --T-
 |---|---|
 | 总入口 / 学习路线 | https://github.com/rose2519/Fluent-ICP-Learning-Lab |
 | **从零开始完整教程（只看这一篇，Part 1–5）** | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/tutorials/从零开始-2D轴对称ICP仿真-完整教程-StepByStep.md |
-| **我犯过的错·完整总结（ALL-MISTAKES）** | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/mistakes/00-我犯过的错-完整总结-ALL-MISTAKES.md |
+| **踩坑全记录·完整总结（ALL-MISTAKES）** | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/mistakes/00-踩坑全记录-完整总结-ALL-MISTAKES.md |
 | 按报错找坑（65 张故障卡） | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/troubleshooting/INDEX-故障手册总索引.md |
 | Fluent MCP 配置与核验 | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/automation/02-配置FluentMCP-fluent-mcp-setup.md |
 
