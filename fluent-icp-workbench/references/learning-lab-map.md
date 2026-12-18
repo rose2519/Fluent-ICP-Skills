@@ -1,33 +1,38 @@
 # 公开学习仓库地图与最小算例速查
 
 > 仓库：`https://github.com/rose2519/Fluent-ICP-Learning-Lab`（公开，代码 MIT / 文档 CC BY 4.0）。  
-> 另一处是科研实现与版本记录：`ICP-Plasma-Simulation-and-Power-Control-Toolkit`（不是镜像，不复制其原始 Case/Data/私有物性表）。  
+> 本技能已独立为本仓库：`https://github.com/rose2519/Fluent-ICP-Skills`。  
+> 科研实现与版本记录：`ICP-Plasma-Simulation-and-Power-Control-Toolkit`（不是镜像，不复制其原始 Case/Data/私有物性表）。  
 > 注意：教程里的最小算例与教学 UDF 是“设计值 + 静态检查”，原作者没有在 Fluent 里实机逐屏复验；不要把解析值说成 Fluent 实测结果。
 
-## 文档索引
+## 文档索引（教程已合并为单一 Step-by-Step 文档）
 
 | 主题 | 文件 | 在线地址 |
 |---|---|---|
 | 总入口 / 学习路线 | `README.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab |
-| 第 1 课：空目录建 2D 轴对称直管（几何+网格） | `docs/tutorials/01-geometry-and-mesh.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/tutorials/01-geometry-and-mesh.md |
-| 第 2 课：边界、材料与求解设置（实验 A） | `docs/tutorials/02-boundary-and-solver.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/tutorials/02-boundary-and-solver.md |
-| 第 3 课：首跑验收（残差/压降/质量/能量） | `docs/tutorials/03-first-run-check.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/tutorials/03-first-run-check.md |
-| 第 4 课：第一个教学 UDF（实验 B） | `docs/tutorials/04-udf-source-term.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/tutorials/04-udf-source-term.md |
-| 第 5 课：ICP 参考工况与 Agent 接管（实验 C） | `docs/tutorials/05-icp-reference-case.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/tutorials/05-icp-reference-case.md |
-| 故障手册索引（按症状查） | `docs/troubleshooting/INDEX.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/troubleshooting/INDEX.md |
-| UDF 宏速查 | `docs/udf/01-macros.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/udf/01-macros.md |
-| 项目 UDF 逐函数讲解（v1.3.0） | `docs/udf/02-project-udf-walkthrough.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/udf/02-project-udf-walkthrough.md |
-| Windows 编译与加载 | `docs/udf/03-compile-load-windows.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/udf/03-compile-load-windows.md |
-| 单位、2π 与轴对称 | `docs/udf/04-units-and-axisymmetric.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/udf/04-units-and-axisymmetric.md |
-| MCP / PyFluent / Fluent 会话的区别 | `docs/automation/01-mcp-vs-pyfluent.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/automation/01-mcp-vs-pyfluent.md |
-| Fluent MCP 安装与配置 | `docs/automation/02-fluent-mcp-setup.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/automation/02-fluent-mcp-setup.md |
-| PyFluent 实战手册 | `docs/automation/03-pyfluent-playbook.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/automation/03-pyfluent-playbook.md |
-| 用 Agent 核验 ICP 算例（验收清单） | `docs/automation/04-verify-with-mcp.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/automation/04-verify-with-mcp.md |
-| 公开案例证据表 | `docs/case-evidence.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/case-evidence.md |
-| 精选引用 | `docs/references.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/references.md |
-| 仓库内 Skill | `skills/fluent-icp-workbench/SKILL.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/skills/fluent-icp-workbench/SKILL.md |
+| **从零开始完整教程（Part 1–5）**：几何与网格 → 边界与求解 → 首跑验收 → 第一个教学 UDF → ICP 参考工况与 Agent 接管 | `docs/tutorials/从零开始-2D轴对称ICP仿真-完整教程-StepByStep.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/tutorials/从零开始-2D轴对称ICP仿真-完整教程-StepByStep.md |
+| **我犯过的错·完整总结（ALL-MISTAKES）** | `docs/mistakes/00-我犯过的错-完整总结-ALL-MISTAKES.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/mistakes/00-我犯过的错-完整总结-ALL-MISTAKES.md |
+| 专题：30 kW 功率没进温度 | `docs/mistakes/01-30kW功率没进温度-Power-vs-Temperature.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/mistakes/01-30kW功率没进温度-Power-vs-Temperature.md |
+| 专题：电流缓降与多稳态 | `docs/mistakes/02-电流一直降与多稳态-Current-Drift-and-Multistability.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/mistakes/02-电流一直降与多稳态-Current-Drift-and-Multistability.md |
+| 专题：周期性熄火与全场缩放补丁 | `docs/mistakes/03-周期性熄火与全场缩放补丁-Periodic-Flameout-and-Field-Scaling.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/mistakes/03-周期性熄火与全场缩放补丁-Periodic-Flameout-and-Field-Scaling.md |
+| 专题：单位、物性与 2π | `docs/mistakes/04-单位物性2π-Units-Properties-2pi.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/mistakes/04-单位物性2π-Units-Properties-2pi.md |
+| 专题：UDF 编译成功却没生效 | `docs/mistakes/05-UDF编译成功却没生效-Compiled-but-not-active.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/mistakes/05-UDF编译成功却没生效-Compiled-but-not-active.md |
+| 专题：Chamber15 物性红灯与文献误读 | `docs/mistakes/06-Chamber15物性红灯与文献误读-Property-Red-Flags.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/mistakes/06-Chamber15物性红灯与文献误读-Property-Red-Flags.md |
+| 专题：自动化环境与文件管理 | `docs/mistakes/07-自动化环境与文件管理-Automation-and-File-Hygiene.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/mistakes/07-自动化环境与文件管理-Automation-and-File-Hygiene.md |
+| 故障手册总索引（按症状查，65 卡） | `docs/troubleshooting/INDEX-故障手册总索引.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/troubleshooting/INDEX-故障手册总索引.md |
+| UDF 宏速查 | `docs/udf/01-宏与钩子-UDF-macros.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/udf/01-宏与钩子-UDF-macros.md |
+| 项目 UDF 逐函数讲解（v1.3.0） | `docs/udf/02-项目UDF逐函数讲解-project-walkthrough.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/udf/02-项目UDF逐函数讲解-project-walkthrough.md |
+| Windows 编译与加载 | `docs/udf/03-Windows编译与加载-compile-load.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/udf/03-Windows编译与加载-compile-load.md |
+| 单位、2π 与轴对称 | `docs/udf/04-单位与轴对称-units-axisymmetric.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/udf/04-单位与轴对称-units-axisymmetric.md |
+| MCP / PyFluent / Fluent 会话的区别 | `docs/automation/01-MCP与PyFluent怎么选-mcp-vs-pyfluent.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/automation/01-MCP与PyFluent怎么选-mcp-vs-pyfluent.md |
+| Fluent MCP 安装与配置 | `docs/automation/02-配置FluentMCP-fluent-mcp-setup.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/automation/02-配置FluentMCP-fluent-mcp-setup.md |
+| PyFluent 实战手册 | `docs/automation/03-PyFluent操作手册-pyfluent-playbook.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/automation/03-PyFluent操作手册-pyfluent-playbook.md |
+| 用 Agent 核验 ICP 算例（验收清单） | `docs/automation/04-用MCP核验会话-verify-with-mcp.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/automation/04-用MCP核验会话-verify-with-mcp.md |
+| 公开案例证据表 | `docs/案例证据表-case-evidence.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/案例证据表-case-evidence.md |
+| 精选引用 | `docs/参考资料-references.md` | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/参考资料-references.md |
+| 本 Skill 独立仓库 | `fluent-icp-workbench/SKILL.md` | https://github.com/rose2519/Fluent-ICP-Skills/blob/main/fluent-icp-workbench/SKILL.md |
 
-## 最小教学算例（实验 A + B）速查
+## 最小教学算例（Part 1–4）速查
 
 **几何**：2D 轴对称直管，x∈[0, 0.200] m（轴向），y∈[0, 0.020] m（径向）；左边 x=0 在 y=0.010 m 处分成下半 `wall_hub`（y∈[0,0.010]）和上半 `inlet` 环缝（y∈[0.010,0.020]）；`wall` 为 y=0.020；`outlet` 为 x=0.200；`axis` 为 y=0。  
 **网格主线**：Ansys Meshing，四边形 Quadrilateral/Face Meshing；水平边 100 等分（Δx=2 mm），竖直边 40 等分（Δy=0.5 mm），约 4,000 quads；Fluent Meshing 2D 工作流为备选（不要把 3D Watertight 照搬到 2D）。
@@ -65,13 +70,14 @@
 
 - 空气 10 kPa；1.76 MHz；P90=30000 W；入口 1.8 g/s（0.0018 kg/s）、300 K；Operating Pressure 0；出口 10000 Pa；Fluent 2024 R2 2ddp，稳态，压力基，轴对称，单计算进程。
 - 128 带后腔体网格 12,222 单元：zone 10 线圈固体 97，zone 11 绝缘固体 3,664（固定 300 K），zone 12 流体 8,461；zone 13 轴线；14 压力出口；15 质量入口；18/19 流体侧壁面。
-- 交付场验收数字与保护详见 `power-audit-checklist.md`、`udf-notes.md`；完整参数见第 5 课与 `examples/icp-reference/README.md`。
+- 交付场验收数字与保护详见 `power-audit-checklist.md`、`udf-notes.md`；完整参数见教程 Part 5 与 `examples/icp-reference/README.md`。
 - 不做原始 Case/Data 的公开复现承诺；冷启动未验证，C01 在 300 K 2 步被保护拒绝。
 
 ## 常见问答式入口
 
-- “帮我从零学 Fluent” → 第 1–3 课顺序；不要先上 ICP。
-- “UDF 编译/加载” → 第 4 课 + `udf-notes.md`；先查编码与 `.trn`。
-- “C90 结果怎么验收” → 第 5 课 + `power-audit-checklist.md`。
-- “报错/异常” → `symptom-routing.md` / 第 5 课故障手册索引。
-- “用 Agent 接管” → `mcp-pyfluent-notes.md` + 自动化 02–04。
+- “帮我从零学 Fluent” → 只看那一个 Step-by-Step 文档的 Part 1–3 顺序；不要先上 ICP。
+- “UDF 编译/加载” → 教程 Part 4 + `udf-notes.md`；先查编码与 `.trn`，再看错题专题 05。
+- “C90 结果怎么验收” → 教程 Part 5 + `power-audit-checklist.md`。
+- “报错/异常” → `symptom-routing.md` / 故障手册总索引。
+- “电流一直降/功率到了温度不涨/周期性熄火” → 先看 `docs/mistakes/00` 总表，再进对应专题。
+- “用 Agent 接管” → `mcp-pyfluent-notes.md` + 自动化 01–04。

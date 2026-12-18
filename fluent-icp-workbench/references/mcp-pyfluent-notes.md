@@ -134,4 +134,4 @@ print(solver.settings.solution.monitor.report_files.get_object_names())
 - 不把 `libudf/`、`.trn`、`.cas/.dat` 纳入 Git；提交前用 `scripts/check_repo.py` 一类脚本检查链接、敏感路径与禁提交文件。
 - 证据标记：`[MCP]` / `[PyFluent]` / `[GUI/journal]` / `[CSV]` / `[static]` / `[未验证]`；报告里写清读取时间点或迭代步。
 
-在线详细文档：https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/automation/02-fluent-mcp-setup.md 、https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/automation/03-pyfluent-playbook.md 、https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/automation/04-verify-with-mcp.md 。
+在线详细文档：https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/automation/02-配置FluentMCP-fluent-mcp-setup.md 、https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/automation/03-PyFluent操作手册-pyfluent-playbook.md 、https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/automation/04-用MCP核验会话-verify-with-mcp.md 。

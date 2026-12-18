@@ -100,13 +100,10 @@ python3 scripts/energy_balance.py --mdot-in 1e-4 --T-in 300 --mdot-out 1e-4 --T-
 | 需求 | 页面 |
 |---|---|
 | 总入口 / 学习路线 | https://github.com/rose2519/Fluent-ICP-Learning-Lab |
-| 从零最小 2D 轴对称：几何与网格 | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/tutorials/01-geometry-and-mesh.md |
-| 边界与求解设置 | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/tutorials/02-boundary-and-solver.md |
-| 首跑验收 | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/tutorials/03-first-run-check.md |
-| 第一个教学 UDF（常量体积热源） | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/tutorials/04-udf-source-term.md |
-| ICP 参考工况（C90/v1.3.0） | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/tutorials/05-icp-reference-case.md |
-| 按报错找坑 | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/troubleshooting/INDEX.md |
-| Fluent MCP 配置与核验 | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/automation/02-fluent-mcp-setup.md |
+| **从零开始完整教程（只看这一篇，Part 1–5）** | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/tutorials/从零开始-2D轴对称ICP仿真-完整教程-StepByStep.md |
+| **我犯过的错·完整总结（ALL-MISTAKES）** | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/mistakes/00-我犯过的错-完整总结-ALL-MISTAKES.md |
+| 按报错找坑（65 张故障卡） | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/troubleshooting/INDEX-故障手册总索引.md |
+| Fluent MCP 配置与核验 | https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/automation/02-配置FluentMCP-fluent-mcp-setup.md |
 
 最小教学算例的关键值（**设计值，未在 Fluent 中实机逐屏复验**）：轴向 x∈[0, 0.200] m、径向 y∈[0, 0.020] m 的 2D 轴对称直管；入口为 x=0 上 y∈[0.010, 0.020] m 的环缝，ṁ = 1×10⁻⁴ kg/s（0.1 g/s）、300 K；出口 0 Pa 表压；壁面绝热；层流，Re ≈ 119；流体体积 2.513274×10⁻⁴ m³；50 W 对应 q‴ = 198943.6789 W/m³，解析出口质量平均温度 ≈ 796.8 K；100 W → ≈ 1293.6 K；流量翻倍 → ≈ 548.4 K。不要把解析值说成 Fluent 实测结果。更多见 `references/learning-lab-map.md`。
 

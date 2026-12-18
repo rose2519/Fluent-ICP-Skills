@@ -154,5 +154,5 @@ python3 scripts/energy_balance.py --mdot-in 0.0018 --T-in 300 --mdot-out 0.0018 
 - 回流与单位：BND-01、BND-04、UDF-08
 - 加载与保护：ENV-05、ENV-06、ENV-15、GEO-02
 - 快照与重启：CONV-04
-- 索引：https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/troubleshooting/INDEX.md
-- 在线验收清单：https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/automation/04-verify-with-mcp.md
+- 索引：https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/troubleshooting/INDEX-故障手册总索引.md
+- 在线验收清单：https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/automation/04-用MCP核验会话-verify-with-mcp.md

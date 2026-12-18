@@ -116,6 +116,6 @@ python3 scripts/units_energy.py --table
 python3 scripts/energy_balance.py --mdot-in 1e-4 --T-in 300 --mdot-out 1e-4 --T-out 796.8 --q-source 50
 ```
 
-在线逐函数讲解：https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/udf/02-project-udf-walkthrough.md  
-在线 Windows 编译加载：https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/udf/03-compile-load-windows.md  
-在线单位与轴对称：https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/udf/04-units-and-axisymmetric.md
+在线逐函数讲解：https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/udf/02-项目UDF逐函数讲解-project-walkthrough.md  
+在线 Windows 编译加载：https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/udf/03-Windows编译与加载-compile-load.md  
+在线单位与轴对称：https://github.com/rose2519/Fluent-ICP-Learning-Lab/blob/main/docs/udf/04-单位与轴对称-units-axisymmetric.md
